@@ -1,0 +1,5 @@
+env/
+data/
+recom_slurm.sh
+files.zip
+*__pycache__
